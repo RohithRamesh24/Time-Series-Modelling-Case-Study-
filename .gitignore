@@ -1,0 +1,10 @@
+data/time_series_60min_singleindex.csv
+data/processed/*.csv
+outputs/*.csv
+outputs/*.txt
+outputs/figures/*.png
+outputs/sarima_grid_checkpoint.csv
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
