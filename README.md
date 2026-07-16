@@ -1,7 +1,6 @@
 # Forecasting German Electricity Demand
 
-A single Jupyter notebook that models and forecasts German electricity
-demand, comparing simple statistical benchmarks, SARIMA/SARIMAX,
+Comparing simple statistical benchmarks, SARIMA/SARIMAX,
 feature-based machine learning, and an LSTM neural network.
 
 The project uses hourly electricity load data from Open Power System
